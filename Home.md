@@ -1,1 +1,0 @@
-[Publishing to PyPi](https://github.com/kinverarity1/lasio/wiki/Publishing-to-PyPI)
