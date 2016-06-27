@@ -1,7 +1,7 @@
 1. Ensure you are on master: ``git checkout master``
 2. Make sure there are no staged changes.
 2. Ensure tests are passing (local and Travis CI): ``py.test``
-3. Increment ``__version__`` in las.py
+3. Increment ``__version__`` in las/__init__.py
 4. Find changes since last version release
 5. Summarise these changes in CHANGELOG.md
 4. Commit with a message e.g. ``v1.3``
