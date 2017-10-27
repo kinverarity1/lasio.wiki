@@ -1,3 +1,5 @@
 [[Creating a new release (GitHub and PyPi)]]
 
 [[Additions in LAS 3]]
+
+[["Compliance" ideas]]
