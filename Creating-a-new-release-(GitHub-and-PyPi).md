@@ -1,9 +1,9 @@
 1. Ensure you are on master: ``git checkout master``
 2. Make sure there are no staged changes.
 2. Ensure tests are passing (local and Travis CI): ``py.test``
-3. Increment ``__version__`` in las/__init__.py
 4. Find changes since last version release
 5. Summarise these changes in CHANGELOG.md
+3. Increment ``__version__`` in las/__init__.py
 4. Commit with a message e.g. ``v1.3``
 5. Tag with the same message e.g. ``git tag v1.3``
 6. Push to github - first the commit: ``git push github master``
