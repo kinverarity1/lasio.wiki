@@ -3,7 +3,7 @@
 2. Ensure tests are passing (local and Travis CI): ``py.test``
 4. Find changes since last version release: see [list of commits](https://github.com/kinverarity1/lasio/commits/master).
 5. Summarise these changes in CHANGELOG.md
-3. Increment ``__version__`` in las/__init__.py
+3. Increment ``__version__`` in VERSION file
 4. Commit with a message e.g. ``v1.3``
 5. Tag with the same message e.g. ``git tag v1.3``
 6. Push to github - first the commit: ``git push github master``
