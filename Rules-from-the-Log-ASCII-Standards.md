@@ -1,4 +1,4 @@
-## Complete list of rules to be checked for Version 1.2
+## LAS 1.2 (complete)
 
 - [ ] [Filename ends with ".las" - if applicable](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L177)
 - [ ] [Last section in file is the data `~A` section](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L187) (also on [line 424](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L424))
@@ -32,7 +32,17 @@
 - [ ] [In wrapped mode, decimal points must be vertically aligned in the data section](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L439)
 - [ ] [Exponents are not permitted in the data section](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L442)
 
-## Incomplete list of rules to be checked for Version 2.0
+## LAS 2.0 (Incomplete)
 
-## Incomplete list of rules to be checked for Version 3.0
+- [ ] [Only ASCII 10, 13 and 32-126 inclusive are permitted](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L60-L63)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
 
+## LAS 3.0 (Incomplete)
