@@ -1,8 +1,7 @@
 ## Complete list of rules to be checked for Version 1.2
 
 - [ ] [Filename ends with ".las" - if applicable](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L177)
-- [ ] [Last section in file is the data (`~A`) section] (https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L187)  
- (also on [line 424](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L424))
+- [ ] [Last section in file is the data `~A` section](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L187) (also on [line 424](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L424))
 - [ ] [`~` must be the first non-space and non-quotation character in a file](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L207)
 - [ ] [Uppercase characters immediately following a `~` are "reserved for use by the committee"](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L207)
 - [ ] [`#` can appear as the first non-space and non-quotation character on any line above data section, and will then be treated as a comment line](https://github.com/kinverarity1/lasio/blob/c0abaffc1656e7acdfdb12efff37d0f2cf845c66/standards/LAS12_Standards.txt#L215)
