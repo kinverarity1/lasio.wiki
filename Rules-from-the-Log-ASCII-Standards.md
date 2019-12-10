@@ -51,7 +51,7 @@
 - [ ] [The `~V` section must be the first section](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L212) - Note this is a requirement whereas in LAS 1.2 it was a recommendation.
 - [ ] [The `~V` section must have a `VERS` item containing fixed content](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L217)
 - [ ] [The `~V` section must have a `WRAP` item containing fixed content](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L223-L227)
-- [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
+- [ ] [If wrapped, all lines will be <= 80 chars including `\r` and `\n`](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L230-L232)
 - [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
 - [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
 - [ ] [](https://github.com/kinverarity1/lasio/blob/7ff37548c896bd50f08671e638ab35720f272591/standards/LAS_20_Update_Jan2014.txt#L)
