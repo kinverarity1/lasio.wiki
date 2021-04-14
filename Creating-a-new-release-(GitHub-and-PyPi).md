@@ -13,7 +13,8 @@
 14. Also create a source distribution: ``python setup.py sdist``
 15. This will put a source distribution archive in ``dist/``
 14. Upload all the new distribution release files (wheel and archive) to PyPI: ``twine upload -u USERNAME -p PASSWORD dist/file``
-15. Create a new GitHub release - https://github.com/kinverarity1/lasio/releases/new - select the tag, and copy the CHANGELOG text in.
+15. Create a new GitHub release - https://github.com/kinverarity1/lasio/releases/new - select the tag
+16. Copy the CHANGELOG text in - convert to RST to Markdown quickly by replacing `` `# `` with `` # `` and `` `_ `` with `` ``.
 16. Copy the wheel and source distribution archive files into the release page.
 17. Publish the release.
 
