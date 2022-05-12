@@ -4,7 +4,7 @@
 4. Check that [GitHub Actions Python CI](https://github.com/kinverarity1/lasio/actions/workflows/ci-tests.yml) for ``master`` is passing.
 5. Find changes since last version release: see [list of commits](https://github.com/kinverarity1/lasio/commits/master).
 6. Summarise these changes in [docs/source/changelog.rst](docs/source/changelog.rst)
-7. Run the Jupyter Noteook at [docs/Add links to GitHub for all issue and PR refs in changelog.ipynb](docs/Add links to GitHub for all issue and PR refs in changelog.ipynb) to add hyperlinks for all issue and PR references.
+7. Run the Jupyter Noteook at [docs/Add links to GitHub for all issue and PR refs in changelog.ipynb](docs/Add%20links%20to%20GitHub%20for%20all%20issue%20and%20PR%20refs%20in%20changelog.ipynb) to add hyperlinks for all issue and PR references.
 8. Commit with a message e.g. ``Release v1.3``
 9. Tag with the same message e.g. ``git tag v1.3``
 10. Push to github - first the commit: ``git push origin master``
